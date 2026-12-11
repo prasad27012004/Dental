@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Dondapati Dental &amp; Implants</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=Lora:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=12" />
+</head>
+<body data-page="gallery">
+  <div id="site-header-mount"></div>
+
+  <!-- PAGE BANNER -->
+  <section class="page-banner">
+    <div class="container page-banner-grid">
+      <div>
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Gallery</span></div>
+        <h1>Inside <span style="color: var(--plum-deep);">Dondapati Dental</span> &amp; Smiles</h1>
+        <p class="section-subtitle">
+          Explore our calm reception suites, spotless Class-B sterilized operatories, 3D implant diagnostics, and healthy smile transformations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY GRID -->
+  <section class="section ambient-bg">
+    <div class="container">
+      <div class="filter-bar" id="galleryFilters">
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill active" data-cat="all">All Photos</button>
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill" data-cat="interior">Clinic Suites</button>
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill" data-cat="technology">3D Tech &amp; Implants</button>
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill" data-cat="team">Doctors &amp; Care</button>
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill" data-cat="smiles">Smile Aesthetics</button>
+      </div>
+
+      <div class="grid-3" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true">
+    <div class="modal-box" style="padding: 24px;">
+      <button class="modal-close" id="closeLightbox" aria-label="Close image">&times;</button>
+      <img id="lightboxImg" src="" alt="" style="width: 100%; border-radius: 16px; max-height: 68vh; object-fit: cover; margin-bottom: 16px;" />
+      <h3 id="lightboxTitle" style="font-size: 1.6rem; margin-bottom: 4px;"></h3>
+      <p id="lightboxSubtitle" style="color: var(--ink-secondary); font-size: 0.94rem;"></p>
+    </div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/data.js?v=13"></script>
+  <script src="assets/js/app.js?v=13"></script>
+  <script>
+    (function () {
+      const grid = document.getElementById("galleryGrid");
+      const filterBtns = document.querySelectorAll("#galleryFilters .filter-pill");
+      const modal = document.getElementById("lightboxModal");
+      const closeBtn = document.getElementById("closeLightbox");
+      const items = (window.DONDAPATI_DATA && window.DONDAPATI_DATA.galleryItems) || [];
+
+      function renderGallery(category) {
+        const list = category === "all" ? items : items.filter((item) => item.category === category);
+        grid.innerHTML = list
+          .map(
+            (item, idx) => `
+          <div class="gallery-item" data-idx="${idx}">
+            <img src="${item.image}" alt="${item.title}" />
+            <div class="gallery-caption">
+              <strong>${item.title}</strong>
+              <span>${item.subtitle}</span>
+            </div>
+          </div>
+        `
+          )
+          .join("");
+
+        document.querySelectorAll(".gallery-item").forEach((el, i) => {
+          el.addEventListener("click", () => {
+            const current = list[i];
+            document.getElementById("lightboxImg").src = current.image;
+            document.getElementById("lightboxTitle").textContent = current.title;
+            document.getElementById("lightboxSubtitle").textContent = current.subtitle;
+            modal.classList.add("open");
+          });
+        });
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderGallery(btn.dataset.cat);
+        });
+      });
+
+      closeBtn.addEventListener("click", () => modal.classList.remove("open"));
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) modal.classList.remove("open");
+      });
+
+      renderGallery("all");
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#116E5A"/>
+      <stop offset="100%" stop-color="#6E4B19"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#F7D994" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7D994" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#bg)"/>
+  <rect width="640" height="380" fill="url(#glow)"/>
+  <rect x="14" y="14" width="612" height="352" rx="14" fill="none" stroke="#F7D994" stroke-opacity="0.34" stroke-width="1.2"/>
+  
+      <g transform="translate(320,180)" fill="none">
+        <!-- Happy Baby Tooth Silhouette -->
+        <path d="M-44,-44 C-48,-80 -14,-88 0,-74 C14,-88 48,-80 44,-44 C42,-16 32,0 34,36 C36,68 22,82 14,82 C7,82 6,42 0,34 C-6,42 -7,82 -14,82 C-22,82 -36,68 -34,36 C-32,0 -42,-16 -44,-44 Z" fill="rgba(255,253,245,0.92)" stroke="#F7D994" stroke-width="3"/>
+        <!-- Friendly Smile inside tooth -->
+        <circle cx="-14" cy="-34" r="3.5" fill="#0B4F40"/>
+        <circle cx="14" cy="-34" r="3.5" fill="#0B4F40"/>
+        <path d="M-14,-16 Q0,-4 14,-16" stroke="#D97E22" stroke-width="3" stroke-linecap="round"/>
+        <!-- Protective Stars -->
+        <path d="M74,-62 L78,-50 L90,-46 L78,-42 L74,-30 L70,-42 L58,-46 L70,-50 Z" fill="#F7D994"/>
+        <path d="M-76,-48 L-73,-39 L-64,-36 L-73,-33 L-76,-24 L-79,-33 L-88,-36 L-79,-39 Z" fill="#F7D994"/>
+      </g>
+    
+  <text x="320" y="324" text-anchor="middle" fill="#F7D994" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="3">PEDIATRIC DENTISTRY</text>
+  <text x="320" y="346" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.88" font-family="Arial, sans-serif" font-size="13">Gentle Smiles for Growing Kids</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E5A4B"/>
+      <stop offset="100%" stop-color="#223E78"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#F7D994" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7D994" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#bg)"/>
+  <rect width="640" height="380" fill="url(#glow)"/>
+  <rect x="14" y="14" width="612" height="352" rx="14" fill="none" stroke="#F7D994" stroke-opacity="0.34" stroke-width="1.2"/>
+  
+      <g transform="translate(320,175)" fill="none">
+        <circle cx="0" cy="0" r="82" stroke="rgba(247,217,148,0.35)" stroke-width="2"/>
+        <path d="M0,-58 L14,-18 L56,-18 L22,6 L35,46 L0,22 L-35,46 L-22,6 L-56,-18 L-14,-18 Z" fill="rgba(255,253,245,0.92)" stroke="#F7D994" stroke-width="2.4"/>
+        <circle cx="0" cy="0" r="14" fill="#0E5A4B"/>
+      </g>
+    
+  <text x="320" y="324" text-anchor="middle" fill="#F7D994" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="3">JOURNAL · PEDIATRIC CARE</text>
+  <text x="320" y="346" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.88" font-family="Arial, sans-serif" font-size="13">Calm First Dental Milestones</text>
+</svg>

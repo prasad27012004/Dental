@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book an Appointment | Dondapati Dental &amp; Implants</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=Lora:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=10" />
+</head>
+<body data-page="book">
+  <div id="site-header-mount"></div>
+
+  <!-- DIRECT APPOINTMENT FORM PAGE (OPENS IMMEDIATELY TO FORM) -->
+  <section class="section ambient-bg" id="appointmentFormSection" style="padding-top: 38px;">
+    <div class="container">
+      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; margin-bottom: 26px;">
+        <div>
+          <div class="breadcrumb" style="margin-bottom: 6px;"><a href="index.html">Home</a> <span>/</span> <span>Book an Appointment</span></div>
+          <h1 class="hero-title" style="font-size: clamp(1.9rem, 3.2vw, 2.65rem); margin-bottom: 4px; padding-bottom: 8px;">Book an Appointment</h1>
+        </div>
+        <div style="display: flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(144,32,120,0.18);">
+          <span style="color: var(--emerald-heal); font-weight: 700;">&#9679;</span>
+          <span style="font-size: 0.86rem; font-weight: 600; color: var(--ink-primary);">Same-Week Slots Open</span>
+        </div>
+      </div>
+
+      <div class="split-layout" style="align-items: start; grid-template-columns: 1.25fr 0.75fr;">
+      <div class="form-card">
+        <span class="eyebrow">Instant Appointment Request</span>
+        <h2 style="font-size: 2rem; margin-bottom: 20px;">Patient &amp; Visit Details</h2>
+
+        <form id="appointmentForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="pName">Patient Full Name *</label>
+              <input id="pName" type="text" class="form-control" placeholder="e.g., Srinivasulu Naidu" required />
+            </div>
+
+            <div class="form-group">
+              <label for="pPhone">Mobile Number *</label>
+              <input id="pPhone" type="tel" class="form-control" placeholder="+91 98480 45612" required />
+            </div>
+
+            <div class="form-group">
+              <label for="pEmail">Email Address</label>
+              <input id="pEmail" type="email" class="form-control" placeholder="patient@example.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="pDate">Preferred Date *</label>
+              <input id="pDate" type="date" class="form-control" required />
+            </div>
+
+            <div class="form-group full">
+              <label for="pService">Select Dental Service *</label>
+              <select id="pService" class="form-control" required></select>
+            </div>
+
+            <div class="form-group full">
+              <label for="pDoctor">Preferred Specialist</label>
+              <select id="pDoctor" class="form-control">
+                <option value="First Available Specialist">First Available Specialist</option>
+                <option value="Dr. S. Dondapati">Dr. S. Dondapati, MDS (Chief Implantologist &amp; Prosthodontist)</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label>Preferred Time Slot *</label>
+              <div class="slot-grid" id="slotGrid">
+                <button type="button" class="slot-pill selected" data-slot="10:00 AM">10:00 AM</button>
+                <button type="button" class="slot-pill" data-slot="11:30 AM">11:30 AM</button>
+                <button type="button" class="slot-pill" data-slot="01:00 PM">01:00 PM</button>
+                <button type="button" class="slot-pill" data-slot="04:00 PM">04:00 PM</button>
+                <button type="button" class="slot-pill" data-slot="05:30 PM">05:30 PM</button>
+                <button type="button" class="slot-pill" data-slot="07:00 PM">07:00 PM</button>
+              </div>
+              <input type="hidden" id="pSlot" value="10:00 AM" />
+            </div>
+
+            <div class="form-group full">
+              <label for="pNotes">Symptoms or Notes (Optional)</label>
+              <textarea id="pNotes" rows="3" class="form-control" placeholder="Tell us if you have tooth sensitivity, want a smile preview, or need a CBCT scan..."></textarea>
+            </div>
+          </div>
+
+          <div style="margin-top: 26px; display: flex; gap: 14px; flex-wrap: wrap;">
+            <button type="submit" class="btn-glass btn-glass-plum btn-glass-lg" style="flex: 1;">
+              &#128197; Confirm Appointment Request
+            </button>
+            <a href="services.html" class="btn-glass btn-glass-ivory btn-glass-lg">
+              Review Services
+            </a>
+          </div>
+        </form>
+
+        <div class="confirmation-box" id="bookingConfirmation"></div>
+      </div>
+
+      <!-- SIDEBAR SUMMARY -->
+      <div style="display: flex; flex-direction: column; gap: 22px;">
+        <div class="media-frame tone-gold">
+          <img src="assets/images/smile-care.jpg" alt="Confident Healthy Smile at Dondapati Dental" />
+        </div>
+
+        <div class="glass-surface-card" style="background: linear-gradient(135deg, rgba(246,240,247,0.9), rgba(238,246,243,0.9));">
+          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
+            <img src="assets/images/logo.jpg" alt="Dondapati Crest" style="width: 58px; height: 58px; border-radius: 50%; object-fit: cover; border: 2px solid var(--amber-gold); background: #fff;" />
+            <div>
+              <h3 style="font-size: 1.4rem; color: var(--plum-deep);">What to Expect</h3>
+              <span style="font-size: 0.82rem; color: var(--ink-muted);">Your First Visit Experience</span>
+            </div>
+          </div>
+          <ul class="service-bullets" style="margin-bottom: 0;">
+            <li>Warm welcome with zero hurried waiting rooms</li>
+            <li>Low-radiation digital RVG / 3D CBCT scan if needed</li>
+            <li>Clear written treatment options &amp; transparent pricing</li>
+            <li>Strict 7-step Class-B autoclave instrument sterility</li>
+          </ul>
+        </div>
+
+        <div class="classic-card" style="padding: 24px;">
+          <h3 style="font-size: 1.35rem; margin-bottom: 8px;">Need Immediate Dental Relief?</h3>
+          <p style="font-size: 0.9rem; color: var(--ink-secondary); margin-bottom: 16px;">
+            Experiencing sudden toothache, swelling, or a chipped front tooth? Call our priority desk directly for same-day emergency relief.
+          </p>
+          <a href="tel:+919848045612" class="btn-glass btn-glass-gold btn-glass-sm" style="width: 100%;">
+            &#128222; Call +91 98480 45612
+          </a>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/data.js?v=13"></script>
+  <script src="assets/js/app.js?v=13"></script>
+  <script>
+    (function () {
+      const serviceSelect = document.getElementById("pService");
+      const doctorSelect = document.getElementById("pDoctor");
+      const dateInput = document.getElementById("pDate");
+      const slotBtns = document.querySelectorAll("#slotGrid .slot-pill");
+      const slotHidden = document.getElementById("pSlot");
+      const services = (window.DONDAPATI_DATA && window.DONDAPATI_DATA.services) || [];
+
+      // Populate services dropdown
+      serviceSelect.innerHTML = services
+        .map((s) => `<option value="${s.id}">${s.title} (${s.tag})</option>`)
+        .join("");
+
+      // Pre-fill date to tomorrow
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      dateInput.value = tomorrow.toISOString().split("T")[0];
+      dateInput.min = new Date().toISOString().split("T")[0];
+
+      // Read query params (?service=... & ?doctor=...)
+      const params = new URLSearchParams(window.location.search);
+      const qService = params.get("service");
+      const qDoctor = params.get("doctor");
+      if (qService && services.some((s) => s.id === qService)) {
+        serviceSelect.value = qService;
+      }
+      if (qDoctor) {
+        Array.from(doctorSelect.options).forEach((opt) => {
+          if (opt.value.toLowerCase().includes(qDoctor.toLowerCase())) {
+            doctorSelect.value = opt.value;
+          }
+        });
+      }
+
+      // Slot selection
+      slotBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          slotBtns.forEach((b) => b.classList.remove("selected"));
+          btn.classList.add("selected");
+          slotHidden.value = btn.dataset.slot;
+        });
+      });
+
+      // Handle submit
+      document.getElementById("appointmentForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = document.getElementById("pName").value.trim();
+        const phone = document.getElementById("pPhone").value.trim();
+        const date = dateInput.value;
+        const slot = slotHidden.value;
+        const serviceText = serviceSelect.options[serviceSelect.selectedIndex].text;
+        const doctor = doctorSelect.value;
+        const refCode = "DD-" + Math.floor(100000 + Math.random() * 900000);
+
+        const box = document.getElementById("bookingConfirmation");
+        box.innerHTML = `
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px;">
+            <strong style="color: var(--emerald-heal); font-size: 1.12rem;">&#10004; Appointment Request Confirmed</strong>
+            <span style="background: #FFFFFF; padding: 4px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; color: var(--plum-deep); border: 1px solid rgba(120,33,119,0.2);">Ref: ${refCode}</span>
+          </div>
+          <p style="font-size: 0.92rem; color: var(--ink-secondary); margin-bottom: 6px;">
+            Thank you, <strong>${name}</strong>. Your appointment for <strong>${serviceText}</strong> with <strong>${doctor}</strong> is scheduled for <strong>${date}</strong> at <strong>${slot}</strong>.
+          </p>
+          <p style="font-size: 0.84rem; color: var(--ink-muted);">
+            A confirmation SMS/WhatsApp reminder will be sent to <strong>${phone}</strong>.
+          </p>
+        `;
+        box.classList.add("show");
+      });
+    })();
+  </script>
+</body>
+</html>

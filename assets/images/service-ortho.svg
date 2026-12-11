@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172B54"/>
+      <stop offset="100%" stop-color="#0D5446"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#E2A954" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E2A954" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#bg)"/>
+  <rect width="640" height="380" fill="url(#glow)"/>
+  <rect x="14" y="14" width="612" height="352" rx="14" fill="none" stroke="#E2A954" stroke-opacity="0.34" stroke-width="1.2"/>
+  
+      <g transform="translate(320,185)" fill="none">
+        <!-- Dental Arch Curve -->
+        <path d="M-98,55 C-98,-65 98,-65 98,55" stroke="rgba(255,255,255,0.28)" stroke-width="26" stroke-linecap="round"/>
+        <path d="M-98,55 C-98,-65 98,-65 98,55" stroke="#E2A954" stroke-width="2.5" stroke-dasharray="6 5" stroke-linecap="round"/>
+        <!-- Aligner Segments -->
+        <circle cx="-82" cy="18" r="13" fill="rgba(255,255,255,0.88)" stroke="#E2A954" stroke-width="2"/>
+        <circle cx="-58" cy="-18" r="14" fill="rgba(255,255,255,0.90)" stroke="#E2A954" stroke-width="2"/>
+        <circle cx="-22" cy="-38" r="15" fill="rgba(255,255,255,0.94)" stroke="#E2A954" stroke-width="2"/>
+        <circle cx="22" cy="-38" r="15" fill="rgba(255,255,255,0.94)" stroke="#E2A954" stroke-width="2"/>
+        <circle cx="58" cy="-18" r="14" fill="rgba(255,255,255,0.90)" stroke="#E2A954" stroke-width="2"/>
+        <circle cx="82" cy="18" r="13" fill="rgba(255,255,255,0.88)" stroke="#E2A954" stroke-width="2"/>
+        <!-- Translucent Aligner Shell -->
+        <path d="M-108,58 C-108,-82 108,-82 108,58" stroke="rgba(255,255,255,0.65)" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    
+  <text x="320" y="324" text-anchor="middle" fill="#E2A954" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="3">ORTHODONTICS & CLEAR ALIGNERS</text>
+  <text x="320" y="346" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.88" font-family="Arial, sans-serif" font-size="13">Precision Arch Alignment</text>
+</svg>

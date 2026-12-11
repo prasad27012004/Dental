@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#162A4E"/>
+      <stop offset="100%" stop-color="#0E4A52"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#8CE8D8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8CE8D8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#bg)"/>
+  <rect width="640" height="380" fill="url(#glow)"/>
+  <rect x="14" y="14" width="612" height="352" rx="14" fill="none" stroke="#8CE8D8" stroke-opacity="0.34" stroke-width="1.2"/>
+  
+      <g transform="translate(320,180)" fill="none">
+        <!-- CBCT Orbital Rings -->
+        <circle cx="0" cy="0" r="96" stroke="rgba(140,232,216,0.28)" stroke-width="1.6" stroke-dasharray="6 4"/>
+        <ellipse cx="0" cy="0" rx="118" ry="44" transform="rotate(-18)" stroke="#E2A954" stroke-width="2"/>
+        <ellipse cx="0" cy="0" rx="118" ry="44" transform="rotate(18)" stroke="#8CE8D8" stroke-width="2"/>
+        <!-- Central Arch Scan -->
+        <path d="M-42,20 C-42,-36 42,-36 42,20" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="-26" cy="-12" r="5" fill="#8CE8D8"/>
+        <circle cx="0" cy="-22" r="6" fill="#E2A954"/>
+        <circle cx="26" cy="-12" r="5" fill="#8CE8D8"/>
+      </g>
+    
+  <text x="320" y="324" text-anchor="middle" fill="#8CE8D8" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="3">3D DIGITAL RADIOLOGY & CBCT</text>
+  <text x="320" y="346" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.88" font-family="Arial, sans-serif" font-size="13">Low-Dose Cone Beam Imaging</text>
+</svg>

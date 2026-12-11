@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5A1758"/>
+      <stop offset="100%" stop-color="#9B4E23"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#F6D59B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F6D59B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#bg)"/>
+  <rect width="640" height="380" fill="url(#glow)"/>
+  <rect x="14" y="14" width="612" height="352" rx="14" fill="none" stroke="#F6D59B" stroke-opacity="0.34" stroke-width="1.2"/>
+  
+      <g transform="translate(320,175)" fill="none">
+        <ellipse cx="0" cy="0" rx="132" ry="74" stroke="rgba(246,213,155,0.35)" stroke-width="1.6"/>
+        <!-- Smile Arch -->
+        <path d="M-104,-8 C-62,48 62,48 104,-8" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M-92,-16 C-52,20 52,20 92,-16" stroke="rgba(255,255,255,0.45)" stroke-width="1.8" stroke-linecap="round"/>
+        <!-- Individual Veneer Facets -->
+        <rect x="-54" y="-22" width="22" height="32" rx="6" fill="rgba(255,255,255,0.88)" stroke="#E2A954" stroke-width="1.6"/>
+        <rect x="-28" y="-24" width="25" height="36" rx="6" fill="rgba(255,255,255,0.95)" stroke="#E2A954" stroke-width="1.8"/>
+        <rect x="3" y="-24" width="25" height="36" rx="6" fill="rgba(255,255,255,0.95)" stroke="#E2A954" stroke-width="1.8"/>
+        <rect x="32" y="-22" width="22" height="32" rx="6" fill="rgba(255,255,255,0.88)" stroke="#E2A954" stroke-width="1.6"/>
+        <!-- Sparkles -->
+        <path d="M84,-48 L88,-34 L102,-30 L88,-26 L84,-12 L80,-26 L66,-30 L80,-34 Z" fill="#F6D59B"/>
+        <path d="M-84,-52 L-81,-42 L-71,-39 L-81,-36 L-84,-26 L-87,-36 L-97,-39 L-87,-42 Z" fill="#F6D59B"/>
+      </g>
+    
+  <text x="320" y="324" text-anchor="middle" fill="#F6D59B" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="3">AESTHETIC & DIGITAL SMILE DESIGN</text>
+  <text x="320" y="346" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.88" font-family="Arial, sans-serif" font-size="13">Porcelain Veneers & Whitening</text>
+</svg>

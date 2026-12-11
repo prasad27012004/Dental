@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services &amp; Treatments | Dondapati Dental &amp; Implants</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=Lora:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=12" />
+</head>
+<body data-page="services">
+  <div id="site-header-mount"></div>
+
+  <!-- PAGE BANNER -->
+  <section class="page-banner">
+    <div class="container page-banner-grid">
+      <div>
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Services</span></div>
+        <h1>Comprehensive <span style="color: var(--plum-deep);">Dental Specialties</span></h1>
+        <p class="section-subtitle">
+          Complete specialty dental treatments—from CBCT-guided implants and single-visit root canals to smile designing, laser dentistry, orthodontics, and pediatric care.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES CATALOG WITH GLASSY FILTERS -->
+  <section class="section ambient-bg">
+    <div class="container">
+      <div class="filter-bar" id="serviceFilters">
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill active" data-filter="all">All 11 Specialties</button>
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill" data-filter="implants">Dental Implants</button>
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill" data-filter="restorative">Root Canal &amp; Prosthetics</button>
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill" data-filter="cosmetic">Smile Design &amp; Laser</button>
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill" data-filter="orthodontics">Orthodontics</button>
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill" data-filter="surgical">Gum &amp; Oral Surgery</button>
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill" data-filter="pediatric">Pediatric</button>
+        <button class="btn-glass btn-glass-ivory btn-glass-sm filter-pill" data-filter="diagnostics">3D Diagnostics</button>
+      </div>
+
+      <div class="grid-3" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- FEATURED IMPLANTOLOGY & TECHNOLOGY SPOTLIGHT -->
+  <section class="section" style="background: linear-gradient(135deg, #FAF0F7 0%, #EEF9F2 100%);">
+    <div class="container split-layout">
+      <div class="media-frame tone-sapphire">
+        <img src="assets/images/implant-tech.jpg" alt="3D CBCT Diagnostic Imaging and Titanium Implant Lab" />
+      </div>
+
+      <div class="side-color-panel panel-sapphire">
+        <h2 class="section-title">3D CBCT Planned <em>Implant &amp; Ceramic</em> Lab</h2>
+        <p style="color: var(--ink-secondary); margin-bottom: 18px;">
+          Our diagnostic wing integrates low-dose Cone Beam CT imaging with optical intraoral scanners, allowing our implantologists and prosthodontists to craft biocompatible implants, BPS dentures, and metal-free zirconia crowns with micron-level fit.
+        </p>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="book-appointment.html?service=dental-implants" class="btn-glass btn-glass-plum">
+            Book Implant Assessment &rarr;
+          </a>
+          <a href="contact.html" class="btn-glass btn-glass-ivory">
+            Ask a Specialist
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/data.js?v=13"></script>
+  <script src="assets/js/app.js?v=13"></script>
+  <script>
+    (function () {
+      const grid = document.getElementById("servicesGrid");
+      const filterBtns = document.querySelectorAll("#serviceFilters .filter-pill");
+      const services = (window.DONDAPATI_DATA && window.DONDAPATI_DATA.services) || [];
+
+      function renderServices(category) {
+        const filtered = category === "all" ? services : services.filter((s) => s.category === category);
+        grid.innerHTML = filtered
+          .map(
+            (service) => `
+          <article class="service-card" style="padding: 0; overflow: hidden;">
+            <div class="service-img-wrap">
+              <img src="${service.image}" alt="${service.title}" />
+              <span style="position: absolute; top: 14px; left: 14px; z-index: 3; background: rgba(74, 17, 73, 0.86); backdrop-filter: blur(10px); color: #FFFFFF; border: 1px solid rgba(226, 169, 84, 0.55); font-size: 0.74rem; font-weight: 700; padding: 5px 12px; border-radius: 999px;">
+                ${service.tag}
+              </span>
+            </div>
+            <div style="padding: 24px 26px 26px; display: flex; flex-direction: column; flex: 1; justify-content: space-between;">
+              <div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 8px;">${service.title}</h3>
+                <p style="font-size: 0.92rem; color: var(--ink-secondary); margin-bottom: 14px;">${service.shortDesc}</p>
+                <ul class="service-bullets">
+                  ${service.highlights.map((item) => `<li>${item}</li>`).join("")}
+                </ul>
+              </div>
+              <div>
+                <div style="font-size: 0.8rem; color: var(--emerald-heal); font-weight: 600; margin-bottom: 14px;">
+                  &#128338; Typical Time: ${service.duration}
+                </div>
+                <a href="book-appointment.html?service=${encodeURIComponent(service.id)}" class="btn-glass btn-glass-plum btn-glass-sm" style="width: 100%;">
+                  Book This Service &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+        `
+          )
+          .join("");
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const initialCat = params.get("cat") || "all";
+
+      filterBtns.forEach((btn) => {
+        if (btn.dataset.filter === initialCat) {
+          filterBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+        }
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderServices(btn.dataset.filter);
+        });
+      });
+
+      renderServices(initialCat);
+    })();
+  </script>
+</body>
+</html>

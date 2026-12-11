@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A1149"/>
+      <stop offset="100%" stop-color="#243B6B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#E2A954" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E2A954" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#bg)"/>
+  <rect width="640" height="380" fill="url(#glow)"/>
+  <rect x="14" y="14" width="612" height="352" rx="14" fill="none" stroke="#E2A954" stroke-opacity="0.34" stroke-width="1.2"/>
+  
+      <g transform="translate(320,178)" fill="none">
+        <line x1="-130" y1="42" x2="130" y2="42" stroke="rgba(226,169,84,0.45)" stroke-width="2"/>
+        <!-- 3-Unit Bridge -->
+        <path d="M-92,-28 C-92,-54 -44,-54 -44,-28 L-48,38 L-88,38 Z" fill="rgba(255,255,255,0.85)" stroke="#E2A954" stroke-width="2.2"/>
+        <path d="M-36,-34 C-36,-64 36,-64 36,-34 L30,38 L-30,38 Z" fill="rgba(255,250,242,0.96)" stroke="#E2A954" stroke-width="2.6"/>
+        <path d="M44,-28 C44,-54 92,-54 92,-28 L88,38 L48,38 Z" fill="rgba(255,255,255,0.85)" stroke="#E2A954" stroke-width="2.2"/>
+        <!-- Bridge Connectors -->
+        <rect x="-46" y="-8" width="12" height="16" rx="4" fill="#E2A954"/>
+        <rect x="34" y="-8" width="12" height="16" rx="4" fill="#E2A954"/>
+        <path d="M-16,-40 L0,-30 L16,-40" stroke="#4A1149" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    
+  <text x="320" y="324" text-anchor="middle" fill="#E2A954" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="3">CAD/CAM PROSTHODONTICS</text>
+  <text x="320" y="346" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.88" font-family="Arial, sans-serif" font-size="13">Zirconia Crowns & Ceramic Bridges</text>
+</svg>

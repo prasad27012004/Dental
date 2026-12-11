@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A2B4C"/>
+      <stop offset="100%" stop-color="#3F1140"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#E2A954" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E2A954" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#bg)"/>
+  <rect width="640" height="380" fill="url(#glow)"/>
+  <rect x="14" y="14" width="612" height="352" rx="14" fill="none" stroke="#E2A954" stroke-opacity="0.34" stroke-width="1.2"/>
+  
+      <g transform="translate(320,180)" fill="none">
+        <polygon points="0,-96 84,-48 84,48 0,96 -84,48 -84,-48" stroke="rgba(226,169,84,0.38)" stroke-width="2" fill="rgba(255,255,255,0.05)"/>
+        <circle cx="0" cy="0" r="64" stroke="rgba(255,255,255,0.28)" stroke-width="1.6"/>
+        <!-- Surgical Precision Cross & Wisdom Tooth Crest -->
+        <path d="M-12,-40 L12,-40 L12,-12 L40,-12 L40,12 L12,12 L12,40 L-12,40 L-12,12 L-40,12 L-40,-12 L-12,-12 Z" fill="rgba(255,255,255,0.16)" stroke="#E2A954" stroke-width="2.4"/>
+        <circle cx="0" cy="0" r="10" fill="#E2A954"/>
+      </g>
+    
+  <text x="320" y="324" text-anchor="middle" fill="#E2A954" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="3">ORAL & MAXILLOFACIAL SURGERY</text>
+  <text x="320" y="346" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.88" font-family="Arial, sans-serif" font-size="13">Painless Wisdom Tooth & Jaw Care</text>
+</svg>
